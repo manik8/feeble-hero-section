@@ -1,0 +1,593 @@
+.hero {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  min-height: 1080px;
+  background: linear-gradient(0deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), #007AFF;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.hero-bg {
+  position: absolute;
+  bottom: -187.81px;
+  left: 0;
+  width: 100%;
+  height: 581.74px;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.wave-svg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  min-width: 1920px;
+}
+
+/* Birds positioning and animation */
+.bird {
+  position: absolute;
+  z-index: 10;
+}
+
+/* Small birds without bubbles */
+.bird-1 {
+  top: 30%;
+  left: 25%;
+  width: 42.36px;
+  height: 25.3px;
+}
+
+.bird-1 svg {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.bird-2 {
+  top: 43%;
+  right: 7%;
+  width: 42.36px;
+  height: 25.3px;
+}
+
+.bird-3 {
+  top: 27%;
+  left: 15%;
+  width: 42.36px;
+  height: 25.3px;
+}
+
+.bird-4 {
+  top: 28%;
+  right: 27%;
+  width: 42.36px;
+  height: 25.3px;
+}
+
+.bird-with-bubble {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+/* Bird with bubble - bottom right */
+.bird-5 {
+  bottom: 11%;
+  right: 17%;
+  width: 128.21px;
+  height: 76.5px;
+  transform: rotate(-10.97deg);
+}
+
+.bird-5 svg {
+  width: 100%;
+  height: 100%;
+}
+
+.bird-5 .message-bubble {
+  position: absolute;
+  top: 0;
+  left: 20px;
+}
+
+/* Bird with bubble - bottom left center */
+.bird-6 {
+  bottom: 18%;
+  left: 34%;
+  width: 87.74px;
+  height: 52.35px;
+  transform: rotate(23.82deg);
+}
+
+.bird-6 svg {
+  width: 100%;
+  height: 100%;
+}
+
+.bird-6 .message-bubble {
+  position: absolute;
+  top: 0;
+  right: 10px;
+}
+
+/* Bird with bubble - bottom left */
+.bird-7 {
+  bottom: 8%;
+  left: 19%;
+  width: 103.38px;
+  height: 61.65px;
+  transform: rotate(138.35deg);
+}
+
+.bird-7 svg {
+  width: 100%;
+  height: 100%;
+}
+
+.bird-7 .message-bubble {
+  position: absolute;
+  top: 10px;
+  right: 0;
+}
+
+/* Additional bird - top right corner */
+.bird-8 {
+  position: absolute;
+  top: 12%;
+  right: 3%;
+  width: 128.93px;
+  height: 76.9px;
+  transform: rotate(-35.12deg);
+}
+
+.bird-8 svg {
+  width: 100%;
+  height: 100%;
+}
+
+.bird-8 .message-bubble {
+  position: absolute;
+  top: 0;
+  right: 5px;
+}
+
+/* Additional bird - left edge */
+.bird-9 {
+  position: absolute;
+  top: 60%;
+  left: -8%;
+  width: 133.07px;
+  height: 79.4px;
+  transform: rotate(-21.24deg);
+}
+
+.bird-9 svg {
+  width: 100%;
+  height: 100%;
+}
+
+.bird-9 .message-bubble {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+}
+
+/* Additional bird - right edge */
+.bird-10 {
+  position: absolute;
+  top: 74%;
+  right: -5%;
+  width: 133.07px;
+  height: 79.4px;
+  transform: scaleX(-1) rotate(-21.24deg);
+}
+
+.bird-10 svg {
+  width: 100%;
+  height: 100%;
+}
+
+.bird-10 .message-bubble {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+}
+
+.message-bubble {
+  animation: float 3s ease-in-out infinite;
+  background: #007AFF;
+  border-radius: 1000px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  box-shadow: 0 2px 8px rgba(0, 122, 255, 0.3);
+}
+
+.message-bubble-dots {
+  display: flex;
+  gap: 3.98px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.message-bubble-dot {
+  width: 3.98px;
+  height: 3.98px;
+  background: #FFFFFF;
+  border-radius: 50%;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Hero content */
+.hero-content {
+  position: absolute;
+  left: 50%;
+  top: 185px;
+  transform: translateX(-50%);
+  z-index: 20;
+  text-align: center;
+  width: 736px;
+  max-width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.badge {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 4px 8px 5px;
+  gap: 8px;
+  height: 28px;
+  background: #FFFFFF;
+  box-shadow: 0px 1px 4px rgba(12, 12, 13, 0.05);
+  border-radius: 200px;
+}
+
+.badge-icon {
+  width: 32px;
+  height: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.badge-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.badge-text {
+  font-family: 'General Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #006FE8;
+  white-space: nowrap;
+}
+
+.hero-title {
+  font-family: 'General Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 120%;
+  text-align: center;
+  letter-spacing: -0.02em;
+  margin: 0;
+  padding: 0;
+}
+
+.title-blue {
+  color: #007AFF;
+}
+
+.title-black {
+  color: #000000;
+}
+
+.hero-description {
+  font-family: 'General Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 130%;
+  text-align: center;
+  letter-spacing: -0.02em;
+  color: #000000;
+  margin: 0;
+  max-width: 586px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0px;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.btn-primary {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 20px;
+  gap: 8px;
+  background: #007AFF;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'General Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(0, 122, 255, 0.25);
+}
+
+.btn-primary:hover {
+  background: #006FE8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.35);
+}
+
+.btn-secondary {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px 20px;
+  gap: 4px;
+  border: 0.7px solid #6C788F;
+  border-radius: 50px;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  font-family: 'General Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #1D2026;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.btn-secondary .apple-icon {
+  width: 18.43px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.btn-secondary .apple-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.btn-secondary .separator-line {
+  width: 18px;
+  height: 0px;
+  border: 0.5px solid #6C788F;
+  transform: rotate(90deg);
+  flex-shrink: 0;
+}
+
+.btn-secondary > span:last-child {
+  font-family: 'General Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #1D2026;
+}
+
+/* Scroll indicator */
+.scroll-indicator {
+  position: absolute;
+  width: auto;
+  height: 63px;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  z-index: 20;
+}
+
+.scroll-indicator p {
+  font-family: 'General Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 130%;
+  text-align: center;
+  letter-spacing: -0.02em;
+  color: #1D2026;
+  margin: 0;
+}
+
+.scroll-arrow {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.scroll-arrow svg {
+  width: 32px;
+  height: 32px;
+}
+
+.scroll-arrow path {
+  stroke: #1D2026;
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+/* Responsive styles */
+@media (max-width: 1440px) {
+  .hero {
+    min-height: 100vh;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 100vh;
+  }
+  
+  .hero-content {
+    width: 90%;
+    top: 160px;
+    gap: 20px;
+  }
+
+  .hero-title {
+    font-size: 48px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+  
+  .scroll-indicator {
+    bottom: 40px;
+  }
+
+  /* Simplify birds on tablets */
+  .bird-9, .bird-10 {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100vh;
+  }
+
+  .hero-content {
+    width: 90%;
+    padding: 0 20px;
+    top: 140px;
+    gap: 20px;
+  }
+  
+  .badge {
+    padding: 4px 12px 5px;
+    height: auto;
+  }
+  
+  .badge-text {
+    font-size: 14px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-description {
+    font-size: 15px;
+    line-height: 140%;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 16px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    max-width: 350px;
+    justify-content: center;
+  }
+
+  /* Hide most birds on mobile */
+  .bird-1, .bird-2, .bird-3, .bird-4,
+  .bird-8, .bird-9, .bird-10 {
+    display: none;
+  }
+
+  .bird-5, .bird-6, .bird-7 {
+    transform: scale(0.7);
+  }
+  
+  .scroll-indicator {
+    bottom: 30px;
+  }
+  
+  .scroll-indicator p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+  
+  .btn-primary,
+  .btn-secondary {
+    padding: 10px 16px;
+    font-size: 16px;
+  }
+
+  .scroll-indicator {
+    bottom: 20px;
+  }
+  
+  .badge {
+    font-size: 13px;
+    padding: 3px 10px 4px;
+  }
+}
